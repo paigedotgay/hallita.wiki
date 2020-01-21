@@ -1,6 +1,9 @@
 Format:
 `choose <options>`
 
+Aliases:
+`pick`
+
 Details:
 `Selects an item from the given options.`
 
