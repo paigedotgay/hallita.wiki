@@ -1,13 +1,13 @@
-Format:
+Format:  
 `choose <options>`
 
-Aliases:
+Aliases:  
 `pick`
 
-Details:
+Details:  
 `Selects an item from the given options.`
 
-Examples:
+Examples:  
 Because of how Commando reads things, multi-word options should be wrapped in quotes.
 ```
 choose "go to bed" "stay up for one more game" -> I pick go to bed.
