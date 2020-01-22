@@ -1,7 +1,11 @@
-Format:  
-`baro`
+## Format:  
+`void-trader`
 
-Details:
+## Aliases
+- `voidtrader`
+- `baro`
+
+## Details:
 ```
 Gets stats on Warframe's Void Trader, Baro Ki'Teer.
 
